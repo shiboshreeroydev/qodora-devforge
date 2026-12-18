@@ -1,0 +1,1 @@
+{"name":"qodora-devforge","version":"1.0.0","description":"Qodora DevForge — one AI workspace to code, chat, build and ship. Zero-dependency Node server + CLI.","main":"server.js","bin":{"devforge":"cli/devforge.js"},"scripts":{"start":"node server.js","test":"node --test test/*.test.js","seed":"node seed.js"},"engines":{"node":">=18"},"license":"SEE LICENSE"}

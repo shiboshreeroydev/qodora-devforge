@@ -1,0 +1,10 @@
+services:
+  devforge:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      SERVER_SECRET: ${SERVER_SECRET:?set SERVER_SECRET in .env}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+    volumes: ["./data:/app/data"]
+    restart: unless-stopped
