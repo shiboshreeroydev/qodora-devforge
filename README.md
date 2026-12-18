@@ -10,6 +10,8 @@ By Qodora Software Solution Service Ltd., Dhaka.
 ![Tests](https://img.shields.io/badge/tests-20%20passing-brightgreen)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 
+**Live demo:** https://qodora-devforge.up.railway.app
+
 DevForge is a complete, self-hostable AI development service: marketing site,
 coding agent with approve-before-apply diffs and undo, persistent chat,
 website builder with live publishing, personal assistant (tasks / reminders /
